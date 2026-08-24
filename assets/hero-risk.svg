@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 460" role="img" aria-label="Distribution of borrowers by predicted risk, with an approval cut-off separating repaying borrowers from at-risk borrowers">
+  <defs>
+    <linearGradient id="goodFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5a5af0" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#5a5af0" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="riskFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b2064" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#0b2064" stop-opacity="0.02"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="22" flood-color="#0b2064" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <!-- card -->
+  <rect x="16" y="16" width="528" height="428" rx="22" fill="#ffffff" stroke="#e6e9f2" filter="url(#cardShadow)"/>
+
+  <!-- header -->
+  <text x="46" y="58" font-family="-apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#0b2064">Predicted risk across your book</text>
+  <text x="46" y="78" font-family="-apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#5b6478">Sharper separation means wider, safer approvals</text>
+
+  <!-- baseline -->
+  <line x1="66" y1="356" x2="512" y2="356" stroke="#e6e9f2" stroke-width="1.5"/>
+
+  <!-- distributions -->
+  <path d="M 66.0 356.0 L 66.0 353.4 L 71.6 352.4 L 77.2 351.2 L 82.7 349.6 L 88.3 347.5 L 93.9 344.8 L 99.4 341.6 L 105.0 337.6 L 110.6 332.8 L 116.2 327.0 L 121.8 320.3 L 127.3 312.5 L 132.9 303.6 L 138.5 293.7 L 144.1 282.8 L 149.6 270.9 L 155.2 258.3 L 160.8 245.1 L 166.4 231.7 L 171.9 218.2 L 177.5 205.1 L 183.1 192.6 L 188.7 181.3 L 194.2 171.3 L 199.8 163.0 L 205.4 156.8 L 211.0 152.7 L 216.5 151.0 L 222.1 151.8 L 227.7 154.9 L 233.2 160.3 L 238.8 167.8 L 244.4 177.1 L 250.0 187.9 L 255.5 200.0 L 261.1 212.9 L 266.7 226.3 L 272.3 239.8 L 277.9 253.1 L 283.4 265.9 L 289.0 278.1 L 294.6 289.4 L 300.1 299.8 L 305.7 309.1 L 311.3 317.3 L 316.9 324.5 L 322.4 330.6 L 328.0 335.8 L 333.6 340.1 L 339.2 343.6 L 344.8 346.5 L 350.3 348.8 L 355.9 350.6 L 361.5 352.0 L 367.1 353.1 L 372.6 353.9 L 378.2 354.5 L 383.8 354.9 L 389.3 355.2 L 394.9 355.5 L 400.5 355.6 L 406.1 355.8 L 411.7 355.8 L 417.2 355.9 L 422.8 355.9 L 428.4 356.0 L 433.9 356.0 L 439.5 356.0 L 445.1 356.0 L 450.7 356.0 L 456.2 356.0 L 461.8 356.0 L 467.4 356.0 L 473.0 356.0 L 478.6 356.0 L 484.1 356.0 L 489.7 356.0 L 495.3 356.0 L 500.8 356.0 L 506.4 356.0 L 512.0 356.0 L 512.0 356.0 Z" fill="url(#riskFill)"/>
+  <path d="M 66.0 356.0 L 66.0 356.0 L 71.6 356.0 L 77.2 356.0 L 82.7 356.0 L 88.3 356.0 L 93.9 356.0 L 99.4 356.0 L 105.0 356.0 L 110.6 356.0 L 116.2 356.0 L 121.8 355.9 L 127.3 355.9 L 132.9 355.8 L 138.5 355.8 L 144.1 355.7 L 149.6 355.5 L 155.2 355.3 L 160.8 355.1 L 166.4 354.7 L 171.9 354.2 L 177.5 353.6 L 183.1 352.7 L 188.7 351.6 L 194.2 350.2 L 199.8 348.5 L 205.4 346.2 L 211.0 343.5 L 216.5 340.1 L 222.1 336.0 L 227.7 331.1 L 233.2 325.3 L 238.8 318.5 L 244.4 310.7 L 250.0 301.9 L 255.5 291.9 L 261.1 280.8 L 266.7 268.8 L 272.3 255.8 L 277.9 242.0 L 283.4 227.6 L 289.0 212.8 L 294.6 197.9 L 300.1 183.1 L 305.7 168.9 L 311.3 155.6 L 316.9 143.4 L 322.4 132.7 L 328.0 123.8 L 333.6 117.0 L 339.2 112.4 L 344.8 110.2 L 350.3 110.4 L 355.9 113.1 L 361.5 118.2 L 367.1 125.4 L 372.6 134.7 L 378.2 145.7 L 383.8 158.1 L 389.3 171.7 L 394.9 186.0 L 400.5 200.8 L 406.1 215.7 L 411.7 230.5 L 417.2 244.8 L 422.8 258.4 L 428.4 271.3 L 433.9 283.1 L 439.5 294.0 L 445.1 303.7 L 450.7 312.4 L 456.2 320.0 L 461.8 326.5 L 467.4 332.1 L 473.0 336.9 L 478.6 340.8 L 484.1 344.1 L 489.7 346.7 L 495.3 348.8 L 500.8 350.5 L 506.4 351.9 L 512.0 352.9 L 512.0 356.0 Z" fill="url(#goodFill)"/>
+  <path d="M 66.0 353.4 L 71.6 352.4 L 77.2 351.2 L 82.7 349.6 L 88.3 347.5 L 93.9 344.8 L 99.4 341.6 L 105.0 337.6 L 110.6 332.8 L 116.2 327.0 L 121.8 320.3 L 127.3 312.5 L 132.9 303.6 L 138.5 293.7 L 144.1 282.8 L 149.6 270.9 L 155.2 258.3 L 160.8 245.1 L 166.4 231.7 L 171.9 218.2 L 177.5 205.1 L 183.1 192.6 L 188.7 181.3 L 194.2 171.3 L 199.8 163.0 L 205.4 156.8 L 211.0 152.7 L 216.5 151.0 L 222.1 151.8 L 227.7 154.9 L 233.2 160.3 L 238.8 167.8 L 244.4 177.1 L 250.0 187.9 L 255.5 200.0 L 261.1 212.9 L 266.7 226.3 L 272.3 239.8 L 277.9 253.1 L 283.4 265.9 L 289.0 278.1 L 294.6 289.4 L 300.1 299.8 L 305.7 309.1 L 311.3 317.3 L 316.9 324.5 L 322.4 330.6 L 328.0 335.8 L 333.6 340.1 L 339.2 343.6 L 344.8 346.5 L 350.3 348.8 L 355.9 350.6 L 361.5 352.0 L 367.1 353.1 L 372.6 353.9 L 378.2 354.5 L 383.8 354.9 L 389.3 355.2 L 394.9 355.5 L 400.5 355.6 L 406.1 355.8 L 411.7 355.8 L 417.2 355.9 L 422.8 355.9 L 428.4 356.0 L 433.9 356.0 L 439.5 356.0 L 445.1 356.0 L 450.7 356.0 L 456.2 356.0 L 461.8 356.0 L 467.4 356.0 L 473.0 356.0 L 478.6 356.0 L 484.1 356.0 L 489.7 356.0 L 495.3 356.0 L 500.8 356.0 L 506.4 356.0 L 512.0 356.0 " fill="none" stroke="#0b2064" stroke-width="2.5" stroke-opacity="0.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 66.0 356.0 L 71.6 356.0 L 77.2 356.0 L 82.7 356.0 L 88.3 356.0 L 93.9 356.0 L 99.4 356.0 L 105.0 356.0 L 110.6 356.0 L 116.2 356.0 L 121.8 355.9 L 127.3 355.9 L 132.9 355.8 L 138.5 355.8 L 144.1 355.7 L 149.6 355.5 L 155.2 355.3 L 160.8 355.1 L 166.4 354.7 L 171.9 354.2 L 177.5 353.6 L 183.1 352.7 L 188.7 351.6 L 194.2 350.2 L 199.8 348.5 L 205.4 346.2 L 211.0 343.5 L 216.5 340.1 L 222.1 336.0 L 227.7 331.1 L 233.2 325.3 L 238.8 318.5 L 244.4 310.7 L 250.0 301.9 L 255.5 291.9 L 261.1 280.8 L 266.7 268.8 L 272.3 255.8 L 277.9 242.0 L 283.4 227.6 L 289.0 212.8 L 294.6 197.9 L 300.1 183.1 L 305.7 168.9 L 311.3 155.6 L 316.9 143.4 L 322.4 132.7 L 328.0 123.8 L 333.6 117.0 L 339.2 112.4 L 344.8 110.2 L 350.3 110.4 L 355.9 113.1 L 361.5 118.2 L 367.1 125.4 L 372.6 134.7 L 378.2 145.7 L 383.8 158.1 L 389.3 171.7 L 394.9 186.0 L 400.5 200.8 L 406.1 215.7 L 411.7 230.5 L 417.2 244.8 L 422.8 258.4 L 428.4 271.3 L 433.9 283.1 L 439.5 294.0 L 445.1 303.7 L 450.7 312.4 L 456.2 320.0 L 461.8 326.5 L 467.4 332.1 L 473.0 336.9 L 478.6 340.8 L 484.1 344.1 L 489.7 346.7 L 495.3 348.8 L 500.8 350.5 L 506.4 351.9 L 512.0 352.9 " fill="none" stroke="#5a5af0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+
+  <!-- approval threshold -->
+  <line x1="282.3" y1="132" x2="282.3" y2="356" stroke="#12203f" stroke-width="1.6" stroke-dasharray="5 5" stroke-opacity="0.5"/>
+  <g transform="translate(282.3, 118)">
+    <rect x="6" y="-14" width="128" height="24" rx="12" fill="#0b2064"/>
+    <text x="70" y="2" text-anchor="middle" font-family="-apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">Approval cut-off</text>
+  </g>
+
+  <!-- x axis labels -->
+  <text x="66" y="382" font-family="-apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#5b6478">Higher risk</text>
+  <text x="512" y="382" text-anchor="end" font-family="-apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#5b6478">Lower risk</text>
+
+  <!-- legend -->
+  <g transform="translate(46, 418)" font-family="-apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">
+    <circle cx="6" cy="-4" r="6" fill="#5a5af0"/>
+    <text x="20" y="0" fill="#12203f">Repaying borrowers</text>
+    <circle cx="196" cy="-4" r="6" fill="#0b2064" fill-opacity="0.55"/>
+    <text x="210" y="0" fill="#12203f">At-risk borrowers</text>
+  </g>
+</svg>
