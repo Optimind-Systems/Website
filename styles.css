@@ -309,6 +309,19 @@ section { padding: var(--space-section) 0; }
 .case-metric .m-num .accent { color: var(--accent); }
 .case-metric .m-label { color: var(--muted); font-size: 0.92rem; margin-top: 4px; }
 
+/* ---------- Waterfall (case study) ---------- */
+.waterfall-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--gap); }
+.waterfall {
+  margin: 0; background: #fff; border: 1px solid var(--line);
+  border-radius: var(--radius); padding: 24px 24px 16px; box-shadow: var(--shadow);
+}
+.waterfall figcaption { font-size: var(--fs-h3); font-weight: 700; color: var(--navy); margin-bottom: 12px; }
+.waterfall img { width: 100%; height: auto; display: block; }
+
+/* ---------- Button on navy backgrounds ---------- */
+.btn-on-navy { background: #fff; color: var(--navy); }
+.btn-on-navy:hover { background: var(--bg-soft); color: var(--navy); text-decoration: none; box-shadow: var(--shadow); }
+
 /* ---------- Trust list ---------- */
 .trust-item { display: flex; gap: 14px; align-items: flex-start; }
 .trust-item .check {
@@ -350,7 +363,7 @@ section { padding: var(--space-section) 0; }
     text-align: center;
   }
   .grid-2, .grid-3, .grid-4, .steps, .stats,
-  .proof-grid, .compare, .case-metrics { grid-template-columns: 1fr; }
+  .proof-grid, .compare, .case-metrics, .waterfall-grid { grid-template-columns: 1fr; }
   section { padding: var(--space-section-sm) 0; }
   .hero { padding: var(--space-section-sm) 0 56px; }
 }
